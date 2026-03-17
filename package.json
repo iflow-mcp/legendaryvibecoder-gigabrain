@@ -1,5 +1,5 @@
 {
-    "name": "@legendaryvibecoder/gigabrain",
+    "name": "@iflow-mcp/legendaryvibecoder-gigabrain",
     "version": "0.5.3",
     "type": "module",
     "description": "Local-first memory layer for OpenClaw, Codex, and Claude — capture, recall, dedupe, audit, native sync",
@@ -66,11 +66,7 @@
         "mcp"
     ],
     "bin": {
-        "gigabrainctl": "./scripts/gigabrainctl.js",
-        "gigabrain-codex-checkpoint": "./scripts/gigabrain-codex-checkpoint.js",
-        "gigabrain-mcp": "./scripts/gigabrain-mcp.js",
-        "gigabrain-codex-setup": "./scripts/gigabrain-codex-setup.js",
-        "gigabrain-claude-setup": "./scripts/gigabrain-claude-setup.js"
+        "iflow-mcp-legendaryvibecoder-gigabrain": "./scripts/gigabrain-mcp.js"
     },
     "openclaw": {
         "extensions": [
